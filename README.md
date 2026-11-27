@@ -1,49 +1,162 @@
-# 💫 About Me:
-I'm a Full-Stack Software Engineer(backend focused) focused on building secure, scalable, and user-centric applications. My primary expertise is in Java and Spring Boot for backend development, complemented by experience with React and modern web technologies for building responsive, high-performance user interfaces.
+<!-- HERO -->
 
-My technical stack includes Java, Spring Boot, Node.js, Express.js, React, JavaScript, TypeScript, Tailwind CSS, REST APIs, MySQL, MongoDB, Git, GitHub, Swagger, and Docker. I enjoy designing clean architectures, developing reliable APIs, optimizing application performance, and writing maintainable, production-ready code.
+<div align="center">
 
-Currently working on a startup Named As Xvertere  and building projects like sahyog , solarch , and ai agent.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=2ECC71&center=true&vCenter=true&width=600&lines=Building+systems%2C+not+just+features.;Backend+Engineering+%7C+Distributed+Systems;Turning+ideas+into+working+software." />
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ig_manasmishra) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/manas-mishra-aa29a2381) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@ManasMi86815107) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:devmanasmishra@gmail.com) 
+# MANAS MISHRA
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)   ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) 
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) 
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) 
-![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) 
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) 
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) 
-![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) 
-![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) 
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) 
-![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Sentry](https://img.shields.io/badge/sentry-%23362D59.svg?style=for-the-badge&logo=sentry&logoColor=white)  ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=ManasMishraAKaThunder&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=ManasMishraAKaThunder&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ManasMishraAKaThunder&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+**Software Engineer · Backend Development · AI Engineering**
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ManasMishraAKaThunder&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+Building reliable software, scalable backends, and intelligent applications.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
+<br/>
+
+<a href="YOUR_LINKEDIN_URL">LinkedIn</a> &nbsp; / &nbsp;
+<a href="YOUR_PORTFOLIO_URL">Portfolio</a> &nbsp; / &nbsp;
+<a href="mailto:YOUR_EMAIL">Email</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/FOCUS-Backend%20Engineering-2ECC71?style=flat-square&labelColor=111111" />
+<img src="https://img.shields.io/badge/BASED_IN-India-2ECC71?style=flat-square&labelColor=111111" />
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=ManasMishraAKaThunder&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 01 / ABOUT
+
+```yaml
+name: Manas Mishra
+education: B.Tech Computer Science & IT
+
+currently:
+  - Building backend systems with Java & Spring Boot
+  - Exploring distributed systems and microservices
+  - Developing AI-powered applications
+
+interests:
+  - System Design
+  - Backend Architecture
+  - Generative AI
+  - Open Source
+
+mindset: Engineering over hype.
+```
+
+### 02 / TECHNICAL ARSENAL
+
+**LANGUAGES**
+
+`Java` `Python` `JavaScript` `TypeScript` `C` `SQL`
+
+**BACKEND & FRAMEWORKS**
+
+`Spring Boot` `Spring Security` `Node.js` `Express.js` `React`
+
+**DATABASES & INFRASTRUCTURE**
+
+`PostgreSQL` `MongoDB` `Redis` `Kafka` `RabbitMQ`
+
+**TOOLS & ENGINEERING**
+
+`Docker` `Git` `Linux` `Postman` `Jenkins`
+
+**AI & DATA**
+
+`LangChain` `LangGraph` `Pandas` `NumPy` `LLM Applications`
+
+---
+
+### 03 / SELECTED WORK
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**01. SOLARCH**
+
+`BACKEND INFRASTRUCTURE`
+
+A modular Backend-as-a-Service platform built around a plugin-based architecture.
+
+`Node.js` `TypeScript` `SQLite`
+
+</td>
+<td width="50%" valign="top">
+
+**02. SAHYOG**
+
+`DISTRIBUTED SYSTEMS`
+
+A microservices-based collaboration and project management platform.
+
+`Java` `Spring Boot` `Kafka` `Redis`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**03. STREAMPULSE**
+
+`REAL-TIME ENGINEERING`
+
+A real-time streaming system with anomaly detection capabilities.
+
+`Kafka` `Spring Boot` `MongoDB`
+
+</td>
+<td width="50%" valign="top">
+
+**04. MORE IN PROGRESS**
+
+`EXPERIMENTS & EXPLORATION`
+
+Exploring backend architecture, AI systems, automation, and software engineering.
+
+`AI` `APIs` `System Design`
+
+</td>
+</tr>
+</table>
+
+---
+
+### 04 / GITHUB ACTIVITY
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2ECC71&icon_color=2ECC71&text_color=C9D1D9&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=2ECC71&text_color=C9D1D9" />
+
+<br/><br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=0D1117&ring=2ECC71&fire=2ECC71&currStreakLabel=2ECC71&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777" />
+
+</div>
+
+---
+
+### 05 / CURRENTLY EXPLORING
+
+- Designing scalable backend architectures.
+- Understanding distributed systems and event-driven communication.
+- Building applications powered by LLMs and AI agents.
+- Improving problem-solving through Data Structures & Algorithms.
+
+---
+
+<div align="center">
+
+### BUILD. BREAK. UNDERSTAND. IMPROVE.
+
+*Good engineering is invisible. Its impact isn't.*
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=2ECC71&label=PROFILE+VIEWS" />
+
+</div>
