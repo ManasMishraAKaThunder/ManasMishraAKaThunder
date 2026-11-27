@@ -1,125 +1,137 @@
  <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=2ECC71&center=true&vCenter=true&width=650&lines=Building+systems%2C+not+just+features.;Backend+Engineering+%7C+Distributed+Systems;Turning+ideas+into+working+software." alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=2ECC71&center=true&vCenter=true&width=650&lines=Backend+Developer.;Building+Scalable+Systems.;Exploring+AI+%26+Distributed+Architecture." alt="Typing animation"/>
 
 # MANAS MISHRA
 
-**Software Engineer · Backend Development · AI Engineering**
+**Backend Developer · Software Engineer · AI Engineering**
 
-Building reliable software, scalable backends, and intelligent applications.
-
-<br/>
-
-[LinkedIn](YOUR_LINKEDIN_URL) · [Portfolio](YOUR_PORTFOLIO_URL) · [Email](mailto:YOUR_EMAIL)
+Designing and building scalable backend systems, distributed applications, and AI-powered products.
 
 <br/>
 
-<img src="https://img.shields.io/badge/FOCUS-Backend%20Engineering-2ECC71?style=flat-square&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/LOCATION-India-2ECC71?style=flat-square&labelColor=0D1117" />
+<a href="https://github.com/ManasMishraAKaThunder">GitHub</a> ·
+<a href="https://www.linkedin.com/">LinkedIn</a> ·
+<a href="mailto:YOUR_EMAIL">Email</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/BACKEND-ENGINEERING-2ECC71?style=flat-square&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/BUILDING-DISTRIBUTED_SYSTEMS-2ECC71?style=flat-square&labelColor=0D1117"/>
+<img src="https://komarev.com/ghpvc/?username=ManasMishraAKaThunder&style=flat-square&color=2ECC71&label=PROFILE+VIEWS"/>
 
 </div>
 
 ---
 
-## 01 / ABOUT
+## 01 — ABOUT
 
-```yaml
-name: Manas Mishra
-education: B.Tech Computer Science 
+I'm a Computer Science undergraduate focused on building software that solves practical engineering problems.
 
-currently:
-  - Building backend systems with Java & Spring Boot
-  - Exploring distributed systems and microservices
-  - Developing AI-powered applications
+My primary interests lie in backend development, system architecture, distributed systems, and Generative AI.
 
-interests:
-  - Backend Architecture
-  - System Design
-  - Generative AI
-  - Open Source
+- Building backend applications using Java and Spring Boot.
+- Developing REST APIs and microservices.
+- Exploring event-driven architectures and distributed systems.
+- Working with databases, caching, and message brokers.
+- Exploring LLM applications and AI agents.
 
-mindset: Engineering over hype.
+```javascript
+const manas = {
+    role: "Backend Developer",
+    languages: ["Java", "Python", "JavaScript", "TypeScript", "C"],
+    backend: ["Spring Boot", "Node.js", "Express"],
+    databases: ["PostgreSQL", "MongoDB", "Redis"],
+    infrastructure: ["Docker", "Kafka", "Linux"],
+    interests: [
+        "System Design",
+        "Distributed Systems",
+        "Generative AI",
+        "Open Source"
+    ]
+};
 ```
-
-## 02 / TECH STACK
-
-**Languages**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-
-**Backend & Frameworks**
-
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-
-**Databases & Messaging**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-
-**Tools & Infrastructure**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
 ---
 
-## 03 / SELECTED PROJECTS
+## 02 — TECHNOLOGY
+
+<div align="center">
+
+**LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=java,python,js,ts,c&theme=dark" />
+
+**BACKEND & FRAMEWORKS**
+
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express,react&theme=dark" />
+
+**DATABASES & MESSAGING**
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,kafka&theme=dark" />
+
+**TOOLS & INFRASTRUCTURE**
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,postman,jenkins&theme=dark" />
+
+</div>
+
+---
+
+## 03 — FEATURED PROJECTS
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### SOLARCH
+### 01. WORK-BANDHU
 
-`BACKEND INFRASTRUCTURE`
+**AI-powered employment platform**
 
-A modular Backend-as-a-Service platform built around a plugin-based architecture.
+Connecting workers and job opportunities across rural and urban India.
 
-**Stack:** Node.js · TypeScript · SQLite
+`TypeScript` `AI` `Full Stack`
+
+<a href="https://github.com/ManasMishraAKaThunder/WORK-BANDHU">Explore Repository →</a>
 
 </td>
 <td width="50%" valign="top">
 
-### SAHYOG
+### 02. STREAMPULSE
 
-`DISTRIBUTED SYSTEMS`
+**Real-time distributed system**
 
-A microservices-based collaboration and project management platform.
+Event ingestion, processing, analytics, and anomaly detection.
 
-**Stack:** Java · Spring Boot · Kafka · Redis
+`Java` `Kafka` `Spring Boot` `MongoDB`
+
+<a href="https://github.com/ManasMishraAKaThunder/StreamPulse">Explore Repository →</a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### STREAMPULSE
+### 03. UBER CLONE
 
-`REAL-TIME ENGINEERING`
+**Full-stack ride booking application**
 
-A real-time streaming system with anomaly detection capabilities.
+A MERN-based ride booking application with authentication, driver and rider modules, and REST APIs.
 
-**Stack:** Kafka · Spring Boot · MongoDB
+`MongoDB` `Express` `React` `Node.js`
+
+<a href="https://github.com/ManasMishraAKaThunder/Uber-Clone">Explore Repository →</a>
 
 </td>
 <td width="50%" valign="top">
 
-### MORE IN PROGRESS
+### 04. MORE PROJECTS
 
-`ENGINEERING EXPERIMENTS`
+**Engineering experiments**
 
-Exploring backend architecture, AI systems, automation, and software engineering.
+Exploring backend architecture, AI applications, automation, and software engineering.
+
+<a href="https://github.com/ManasMishraAKaThunder?tab=repositories">Explore All Repositories →</a>
 
 </td>
 </tr>
@@ -127,38 +139,41 @@ Exploring backend architecture, AI systems, automation, and software engineering
 
 ---
 
-## 04 / GITHUB STATISTICS
+## 04 — GITHUB ANALYTICS
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2ECC71&icon_color=2ECC71&text_color=C9D1D9" alt="GitHub Statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ManasMishraAKaThunder&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2ECC71&icon_color=2ECC71&text_color=C9D1D9&rank_icon=github" alt="GitHub Stats"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=2ECC71&text_color=C9D1D9" alt="Top Languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManasMishraAKaThunder&layout=compact&hide_border=true&bg_color=0D1117&title_color=2ECC71&text_color=C9D1D9" alt="Top Languages"/>
 
 <br/><br/>
 
-<img width="95%" src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=transparent&hide_border=true&ring=2ECC71&fire=2ECC71&currStreakLabel=2ECC71" alt="GitHub Streak"/>
+<img width="80%" src="https://streak-stats.demolab.com?user=ManasMishraAKaThunder&theme=transparent&hide_border=true&ring=2ECC71&fire=2ECC71&currStreakLabel=2ECC71" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-## 05 / CONTRIBUTION ACTIVITY
+## 05 — CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0D1117&color=2ECC71&line=2ECC71&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ManasMishraAKaThunder&bg_color=0D1117&color=2ECC71&line=2ECC71&point=FFFFFF&area=true&area_color=2ECC71&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub Contribution Graph"/>
 
 </div>
 
 ---
 
-## 06 / CURRENTLY EXPLORING
+## 06 — CURRENT FOCUS
 
-- Scalable backend architectures and system design.
-- Distributed systems and event-driven communication.
-- LLM applications, RAG pipelines, and AI agents.
-- Data structures, algorithms, and problem-solving.
+```text
+01  Backend Engineering      ██████████
+02  Distributed Systems      ████████░░
+03  System Design            ███████░░░
+04  Generative AI            ███████░░░
+05  Problem Solving          ████████░░
+```
 
 ---
 
@@ -166,10 +181,12 @@ Exploring backend architecture, AI systems, automation, and software engineering
 
 ### BUILD. BREAK. UNDERSTAND. IMPROVE.
 
-*Good engineering is invisible. Its impact isn't.*
+*Engineering is not about writing more code. It's about solving better problems.*
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=2ECC71&label=PROFILE+VIEWS" alt="Profile Views"/>
+<a href="https://github.com/ManasMishraAKaThunder?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE_MY_WORK-2ECC71?style=for-the-badge&logo=github&logoColor=black" />
+</a>
 
 </div>
